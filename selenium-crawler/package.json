@@ -12,7 +12,7 @@
   "dependencies": {
     "axios": "^1.20.0",
     "csv-parse": "^7.0.2",
-    "geckodriver": "^4.2.1",
+    "geckodriver": "^4.5.1",
     "selenium-webdriver": "^4.7.1"
   }
 }
